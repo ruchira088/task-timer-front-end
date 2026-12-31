@@ -173,7 +173,9 @@ jobs:
     needs:
       - upload-bundle
 
-    environment: Staging
+    environment:
+      name: Staging
+      url: https://staging.timer.ruchij.com
 
     if: github.ref == 'refs/heads/main'
 
@@ -206,7 +208,9 @@ jobs:
     needs:
       - deploy-to-staging
 
-    environment: Production
+    environment:
+      name: Production
+      url: https://timer.ruchij.com
 
     if: github.ref == 'refs/heads/main'
 
